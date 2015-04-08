@@ -5,7 +5,9 @@ Nota: En la sección 4. Apéndices quedo el texto del template y debe ir:
 
 Repositorio GitHub del proyecto: https://github.com/jmdelbarrio/2-bid
 
-No realizamos el commit con esa modificación al pasar la entrega. No se corrige para no modificar la fecha del doc.
+Tampoco están reflejadas las fechas de las entrevistas.
+
+No realizamos el commit con esa modificación al pasar la entrega. No se corrige para no modificar la fecha del documento entregado.
 
 
 Entrevistas:
