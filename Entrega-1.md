@@ -7,7 +7,6 @@ Repositorio GitHub del proyecto: https://github.com/jmdelbarrio/2-bid
 
 No realizamos el commit con esa modificación al pasar la entrega. No se corrige para no modificar la fecha del doc.
 
-Esto esta en el ERS 
 
 Entrevistas:
 
